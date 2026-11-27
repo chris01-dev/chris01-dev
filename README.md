@@ -94,7 +94,7 @@ Tools used: Unity, C++\
 ## 🚗 Used Vehicle Database Analysis (Apr 2023)
 **Collaborated with a team in creating a user-friendly and informative platform for consumers looking to purchase pre-owned automobiles, part of database college course.**\
 🛠️ Tools used: Python, SQL, PHP\
-🔗 Documentation/Demo: https://www.youtube.com/watch?v=R_fg3yFY--g
+🔗 Documentation/Demo: [Contains Personal Information]
 
 ## 😎 Chaos Theory Lorenz Attractor (Mar 2023)
 **Created an interactive showcase for the Lorenz Attractor algorithm developed in python.**\
