@@ -22,6 +22,11 @@
 
 ---
 
+## 📐 Erdős Problem #111: the n^(1+ε) Conjecture (Nov 2026)
+**Lean 4 proof of a 1981 conjecture of Erdős: for every ε > 0 there is a graph of chromatic number ℵ₁ whose n-vertex subgraphs can be made bipartite by deleting O(n^(1+ε)) edges. Five-page paper with the full argument, plus the 731-line Lean file accepted by the Lean kernel. Not yet peer reviewed.**\
+🛠️ Tools used: Lean 4, Mathlib, Claude Code\
+🔗 Documentation/Demo: https://github.com/chris01-dev/erdos-111-conjecture ([paper, PDF](https://github.com/chris01-dev/erdos-111-conjecture/blob/main/paper/erdos111.pdf))
+
 ## 🖱️ Untitled Idle Clicker (Alpha 0.1.0) (Start Nov 2026)
 **Windows 98-styled 2D pixel art idle game developed in Godot. Click icon.exe to earn Compute, and every big upgrade installs a new program on the desktop that's a game of its own: a brick breaker, a text adventure run by a small AI on your own PC, a dungeon crawler, a coin pusher, and a few more I'd rather you find yourself. Reboot when a run slows down to unlock a big tree of permanent skills.**\
 🛠️ Tools used: Godot, GDScript, Python\
