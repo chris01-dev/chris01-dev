@@ -54,12 +54,12 @@
 ## ♟️ N-Queens Genetic Algorithm + Wisdom of Crowds (Nov 2024)
 **Developed a genetic algorithm with wisdom of crowds implementation to solve N-Queens NP-complete problem, part of artificial intelligence college course.**\
 🛠️ Tools used: Python\
-🔗 Documentation/Demo: https://youtu.be/HRV9NoqrwRo , https://drive.google.com/file/d/1_MxrSY1BQYMGk7JIqHEV1jkrWZXlaj-7/view?usp=sharing
+🔗 Documentation/Demo: [Contains Personal Information] , https://drive.google.com/file/d/1_MxrSY1BQYMGk7JIqHEV1jkrWZXlaj-7/view?usp=sharing
 
 ## 🐴 Contract Robotic Process Automation (Aug 2023 - Present)
 **Developed a robotic process automation solution that extracts key information from ever-changing contract forms. Continuously updated for over 2 years, part of software engineering internship.**\
 🛠️ Tools used: Pega Robot Studio, Microsoft Power Automate, Java, Azure, Apache Spark\
-🔗 Documentation/Demo: https://youtu.be/RAcCAzUyjoM
+🔗 Documentation/Demo: [Contains Personal Information]
 
 ## 🤑 Greedy Heuristic Algorithm (Oct 2024)
 **Implemented a Greedy Heuristic algorithm to solve TSP problem, part of algorithm college course.**\
