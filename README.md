@@ -22,6 +22,11 @@
 
 ---
 
+## 🏘️ Neuron Village (Dec 2026)
+**Pixel art village where every villager is a different small open LLM (3 to 4B, 4-bit) and its personality is a sparse set of neuron pushes in its MLPs instead of a prompt. Interactions between villagers move those neurons, a genetic algorithm with Wisdom of Crowds breeds personas across different model families through a shared activation space, and a built-in 3D neuron explorer shows every steered neuron and replays each turn token by token. Also has an economy, relationships and art the models make themselves.**\
+🛠️ Tools used: Python, PyTorch, Huggingface Transformers, llama.cpp, FastAPI, Three.js\
+🔗 Documentation/Demo: https://github.com/chris01-dev/neuron-village
+
 ## 📐 Erdős Problem #111: the n^(1+ε) Conjecture (Nov 2026)
 **Lean 4 proof of a 1981 conjecture of Erdős: for every ε > 0 there is a graph of chromatic number ℵ₁ whose n-vertex subgraphs can be made bipartite by deleting O(n^(1+ε)) edges. Five-page paper with the full argument, plus the 731-line Lean file accepted by the Lean kernel. Not yet peer reviewed.**\
 🛠️ Tools used: Lean 4, Mathlib, Claude Code\
