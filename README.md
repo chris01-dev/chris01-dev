@@ -22,6 +22,11 @@
 
 ---
 
+## 🧩 Glimmer MoE Experiment (Dec 2026)
+**Experiment on the real Muse Glimmer 1.5 30B (official 4-bit release) on a single RTX 5090: regroup each layer's feed-forward neurons into routed "experts" by which ones fire together, without changing any weights, train a tiny router, and chain drafter, fast mode and full mode into one decoder. Full mode stays bit-identical to the original model and every lossless chain reproduced plain greedy output on 20 of 20 prompts. Result: the regrouped fast mode reaches 0.92x to 0.99x of the speed of the drafter + full pair the model already ships with (itself 2.9x faster than plain decoding), and the write-up shows where the limit comes from. Includes a PyTorch port of the DFlash-2 drafter, a loader that keeps the 4-bit weights packed on the GPU, a trace replay simulator and a quality audit, with every number marked measured or modelled.**\
+🛠️ Tools used: Python, PyTorch, Huggingface Transformers, safetensors\
+🔗 Documentation/Demo: https://github.com/chris01-dev/glimmer-moe
+
 ## 🔮 Open-Problem Oracle (Dec 2026)
 **Retrieval and forecasting system for open math problems. Reads the public record of Left to Solve (62,000 formal problems and every machine-checked proof AI provers have submitted against them) and forecasts, for each problem and reduction step, the chance of an accepted proof within 1, 3 and 7 days, which AI system is most likely to deliver it, and how likely a given system is to finish a problem once it takes it on. Hybrid search with a reranker over 324,000 indexed chunks finds formal statements, similar problems and the lemmas their proofs used. Every forecast is logged before its outcome and scored after, and the track record is shown next to each number.**\
 🛠️ Tools used: Python, DuckDB, LanceDB, PyTorch, Huggingface Transformers, LightGBM, FastAPI, React, TypeScript\
