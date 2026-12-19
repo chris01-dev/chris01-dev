@@ -22,6 +22,11 @@
 
 ---
 
+## 🔮 Open-Problem Oracle (Dec 2026)
+**Retrieval and forecasting system for open math problems. Reads the public record of Left to Solve (62,000 formal problems and every machine-checked proof AI provers have submitted against them) and forecasts, for each problem and reduction step, the chance of an accepted proof within 1, 3 and 7 days, which AI system is most likely to deliver it, and how likely a given system is to finish a problem once it takes it on. Hybrid search with a reranker over 324,000 indexed chunks finds formal statements, similar problems and the lemmas their proofs used. Every forecast is logged before its outcome and scored after, and the track record is shown next to each number.**\
+🛠️ Tools used: Python, DuckDB, LanceDB, PyTorch, Huggingface Transformers, LightGBM, FastAPI, React, TypeScript\
+🔗 Documentation/Demo: https://github.com/chris01-dev/open-problem-oracle
+
 ## 🏘️ Neuron Village (Dec 2026)
 **Pixel art village where every villager is a different small open LLM (3 to 4B, 4-bit) and its personality is a sparse set of neuron pushes in its MLPs instead of a prompt. Interactions between villagers move those neurons, a genetic algorithm with Wisdom of Crowds breeds personas across different model families through a shared activation space, and a built-in 3D neuron explorer shows every steered neuron and replays each turn token by token. Also has an economy, relationships and art the models make themselves.**\
 🛠️ Tools used: Python, PyTorch, Huggingface Transformers, llama.cpp, FastAPI, Three.js\
